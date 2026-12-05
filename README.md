@@ -4,7 +4,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=muhammadhamzamajeed"><img src="https://www.gitskins.com/api/section/hero?username=muhammadhamzamajeed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244782043%3Fu%3D31d4c6ba1b2b292e759c008cfeaa329b6305efd3%26v%3D4" alt="muhammadhamzamajeed hero visual" /></a>
 </p>
 
-**Muhammad Hamza** · Backend or systems engineer
+**Muhammad Hamza** ·Developer
 
 ## About
 
@@ -18,8 +18,8 @@ Build. Code. Innovate.
 
 ## Stack
 
-![Java] ![Html](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Html](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ## Signals
 
 <table>
